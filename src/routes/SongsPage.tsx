@@ -1,4 +1,5 @@
-import { useState, useMemo } from 'react'
+import { useMemo } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import songsData from '../data/songs.json'
 import type { Song } from '../types'
 import { Footer } from '../components/Footer'
@@ -9,7 +10,7 @@ import { usePlayer, ALL_STATION, type Station } from '../player/PlayerProvider'
 const songs = songsData as Song[]
 
 // Extract unique singers from the comma-separated singer field of each song
-const allSingers = Array.from(
+export const allSingers = Array.from(
   new Set(
     songs.flatMap((s) => s.singer.split(',').map((name) => name.trim()))
   )
@@ -19,7 +20,8 @@ const allSingers = Array.from(
 
 export function SongsPage() {
   const { playStation, playSong, station } = usePlayer()
-  const [selectedSinger, setSelectedSinger] = useState<string | null>(null)
+  const [searchParams, setSearchParams] = useSearchParams()
+  const selectedSinger = searchParams.get('singer')
 
   const filteredSongs = useMemo(() => {
     if (!selectedSinger) return songs
@@ -71,7 +73,11 @@ export function SongsPage() {
             <div className="relative flex-1 max-w-sm">
               <select
                 value={selectedSinger || ''}
-                onChange={(e) => setSelectedSinger(e.target.value || null)}
+                onChange={(e) => {
+                  const val = e.target.value
+                  if (val) setSearchParams({ singer: val })
+                  else setSearchParams({})
+                }}
                 className="w-full appearance-none rounded-xl border border-cream/20 bg-soot/60 px-4 py-3 text-sm text-cream/90 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
               >
                 <option value="">All Singers</option>
