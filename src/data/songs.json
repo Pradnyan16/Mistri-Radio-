@@ -1921,43 +1921,43 @@
   },
   {
     "id": "s241",
-    "title": "Karar",
+    "title": "Pain",
     "film": "Single",
     "year": 2023,
     "singer": "Sambata",
-    "youtubeId": "wIL7KzTLxXU"
+    "youtubeId": "L_41mirTX14"
   },
   {
     "id": "s242",
-    "title": "Nusti Charcha",
+    "title": "Gandhi",
     "film": "Single",
-    "year": 2024,
-    "singer": "MC Gavthi",
-    "youtubeId": "5vYQZYaO_5o"
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "t9MAFWz5rdo"
   },
   {
     "id": "s243",
-    "title": "Gavguthi",
+    "title": "Naad Karaycha Nay",
     "film": "Single",
     "year": 2023,
-    "singer": "MC Gavthi",
-    "youtubeId": "cfYCUKQtmp0"
+    "singer": "MC Gawthi, Sambata, Rocksun",
+    "youtubeId": "dtWdUGeAHfg"
   },
   {
     "id": "s244",
-    "title": "Jwala",
-    "film": "Single",
-    "year": 2022,
-    "singer": "Rocksun",
-    "youtubeId": "Umy2Mt-6qaM"
-  },
-  {
-    "id": "s245",
-    "title": "Bhid",
+    "title": "Prashasan",
     "film": "Single",
     "year": 2023,
     "singer": "Rocksun",
-    "youtubeId": "YhCNeMzr64M"
+    "youtubeId": "0D3eyojP1k0"
+  },
+  {
+    "id": "s245",
+    "title": "Diggaj",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "lZylFqZ6jzc"
   },
   {
     "id": "s246",
@@ -2030,5 +2030,725 @@
     "year": 2017,
     "singer": "Guru Randhawa",
     "youtubeId": "dZ0fwJojhrs"
+  },
+  {
+    "id": "s255",
+    "title": "Palti Fire",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Sambata",
+    "youtubeId": "RV7aHXRGsX0"
+  },
+  {
+    "id": "s256",
+    "title": "Kaarte Nibaar",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Sambata",
+    "youtubeId": "WMbEar7IlQs"
+  },
+  {
+    "id": "s257",
+    "title": "Nako Raste Changle",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Sambata",
+    "youtubeId": "vV8XsAx4kFM"
+  },
+  {
+    "id": "s258",
+    "title": "Proud",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Sambata",
+    "youtubeId": "tIUn9UADtv4"
+  },
+  {
+    "id": "s259",
+    "title": "Vazan",
+    "film": "Red Bull 64 Bars",
+    "year": 2023,
+    "singer": "Sambata, Karan Kanchan",
+    "youtubeId": "dFSVuC_8fV0"
+  },
+  {
+    "id": "s260",
+    "title": "Hood Life",
+    "film": "Single",
+    "year": 2024,
+    "singer": "Sambata, Riar Saab",
+    "youtubeId": "NFMVF3eA-Kw"
+  },
+  {
+    "id": "s261",
+    "title": "Pankha Fast",
+    "film": "Single",
+    "year": 2024,
+    "singer": "Sambata, Phenom",
+    "youtubeId": "4QubZXBX_cs"
+  },
+  {
+    "id": "s262",
+    "title": "The Savarkar Rage",
+    "film": "Single",
+    "year": 2024,
+    "singer": "Sambata",
+    "youtubeId": "w-EUJ2UYmgc"
+  },
+  {
+    "id": "s263",
+    "title": "Cash Flow",
+    "film": "Single",
+    "year": 2024,
+    "singer": "Sambata, Riar Saab",
+    "youtubeId": "CA1kplS1z8M"
+  },
+  {
+    "id": "s264",
+    "title": "Maaz",
+    "film": "Single",
+    "year": 2024,
+    "singer": "Sambata, Zero Chill",
+    "youtubeId": "wIL7KzTLxXU"
+  },
+  {
+    "id": "s265",
+    "title": "Yaarian Ch Fikk",
+    "film": "Single",
+    "year": 2024,
+    "singer": "Karan Aujla",
+    "youtubeId": "oJbnTugdcGs"
+  },
+  {
+    "id": "s266",
+    "title": "Unity",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Karan Aujla",
+    "youtubeId": "X-6WiRGgZHs"
+  },
+  {
+    "id": "s267",
+    "title": "Alcohol 2",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Karan Aujla",
+    "youtubeId": "J-qBH_5a_Bc"
+  },
+  {
+    "id": "s268",
+    "title": "Lafaafe",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Karan Aujla",
+    "youtubeId": "gj7ngd5iy0M"
+  },
+  {
+    "id": "s269",
+    "title": "Don't Worry",
+    "film": "Single",
+    "year": 2021,
+    "singer": "Karan Aujla",
+    "youtubeId": "oA0TDB0Lg5Y"
+  },
+  {
+    "id": "s270",
+    "title": "Jhanjar",
+    "film": "Single",
+    "year": 2021,
+    "singer": "Karan Aujla",
+    "youtubeId": "5J1Cc9w6zKw"
+  },
+  {
+    "id": "s271",
+    "title": "Red Eyes",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Karan Aujla",
+    "youtubeId": "wRYCqpaV1iY"
+  },
+  {
+    "id": "s272",
+    "title": "Kya Baat Aa",
+    "film": "Bacthafucup",
+    "year": 2021,
+    "singer": "Karan Aujla",
+    "youtubeId": "x-KbnJ9fvJc"
+  },
+  {
+    "id": "s273",
+    "title": "So Far",
+    "film": "Bacthafucup",
+    "year": 2021,
+    "singer": "Karan Aujla",
+    "youtubeId": "hxd0N29QUxk"
+  },
+  {
+    "id": "s274",
+    "title": "Shot Deke Gayab",
+    "film": "Single",
+    "year": 2019,
+    "singer": "Loka",
+    "youtubeId": "QzGlJvHqRbw"
+  },
+  {
+    "id": "s275",
+    "title": "Chote Sunn",
+    "film": "Single",
+    "year": 2019,
+    "singer": "Loka",
+    "youtubeId": "iRug5hEhKhI"
+  },
+  {
+    "id": "s276",
+    "title": "Hitman",
+    "film": "Single",
+    "year": 2020,
+    "singer": "Loka",
+    "youtubeId": "UOlIi_P_5y0"
+  },
+  {
+    "id": "s277",
+    "title": "Punjab Ki Billo Aur Bombay Se Billa",
+    "film": "Single",
+    "year": 2020,
+    "singer": "Loka",
+    "youtubeId": "mI1cJ_CeT0s"
+  },
+  {
+    "id": "s278",
+    "title": "Bhai Tera Baller Hai",
+    "film": "Single",
+    "year": 2020,
+    "singer": "Loka",
+    "youtubeId": "2MHh6Oq-84g"
+  },
+  {
+    "id": "s279",
+    "title": "Raada",
+    "film": "Autobiography",
+    "year": 2020,
+    "singer": "Loka",
+    "youtubeId": "frUwUsmI6Uk"
+  },
+  {
+    "id": "s280",
+    "title": "Gucci Aur Nike",
+    "film": "Autobiography",
+    "year": 2020,
+    "singer": "Loka",
+    "youtubeId": "CiSp34jVz44"
+  },
+  {
+    "id": "s281",
+    "title": "You Know The Vibes",
+    "film": "Autobiography",
+    "year": 2020,
+    "singer": "Loka",
+    "youtubeId": "FbXLP1GFsug"
+  },
+  {
+    "id": "s282",
+    "title": "Black Money",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Sambata, Loka",
+    "youtubeId": "45UBBsUaM9A"
+  },
+  {
+    "id": "s283",
+    "title": "Mask Off",
+    "film": "Future",
+    "year": 2017,
+    "singer": "Future",
+    "youtubeId": "xvZqHgFz51I"
+  },
+  {
+    "id": "s284",
+    "title": "Life Is Good",
+    "film": "High Off Life",
+    "year": 2020,
+    "singer": "Future, Drake",
+    "youtubeId": "l0U7SxXHkPY"
+  },
+  {
+    "id": "s285",
+    "title": "Jumpman",
+    "film": "What A Time To Be Alive",
+    "year": 2015,
+    "singer": "Future, Drake",
+    "youtubeId": "drprt4Dft7Y"
+  },
+  {
+    "id": "s286",
+    "title": "Wait for U",
+    "film": "I Never Liked You",
+    "year": 2022,
+    "singer": "Future, Drake, Tems",
+    "youtubeId": "rP09GUQFDFk"
+  },
+  {
+    "id": "s287",
+    "title": "Way 2 Sexy",
+    "film": "Astronomical",
+    "year": 2021,
+    "singer": "Future, Drake, Young Thug",
+    "youtubeId": "vX9msKu75qs"
+  },
+  {
+    "id": "s288",
+    "title": "Codeine Crazy",
+    "film": "Monster",
+    "year": 2014,
+    "singer": "Future",
+    "youtubeId": "7cDYYvOhKwg"
+  },
+  {
+    "id": "s289",
+    "title": "Perkys Calling",
+    "film": "Beast Mode",
+    "year": 2015,
+    "singer": "Future",
+    "youtubeId": "isU7n-XNSbA"
+  },
+  {
+    "id": "s290",
+    "title": "Fine China",
+    "film": "Honest",
+    "year": 2014,
+    "singer": "Future",
+    "youtubeId": "e1KmvsLwmVc"
+  },
+  {
+    "id": "s291",
+    "title": "Turn On the Lights",
+    "film": "Pluto",
+    "year": 2012,
+    "singer": "Future",
+    "youtubeId": "zIrhcTkHX_A"
+  },
+  {
+    "id": "s292",
+    "title": "March Madness",
+    "film": "56 Nights",
+    "year": 2015,
+    "singer": "Future",
+    "youtubeId": "pJ-c5NsKjXo"
+  },
+  {
+    "id": "s293",
+    "title": "Low Life",
+    "film": "EVOL",
+    "year": 2016,
+    "singer": "Future, The Weeknd",
+    "youtubeId": "K_9tX4eHztY"
+  },
+  {
+    "id": "s294",
+    "title": "Dior",
+    "film": "Meet the Woo",
+    "year": 2019,
+    "singer": "Pop Smoke",
+    "youtubeId": "oorVWW9ywG0"
+  },
+  {
+    "id": "s295",
+    "title": "Welcome to the Party",
+    "film": "Meet the Woo",
+    "year": 2019,
+    "singer": "Pop Smoke",
+    "youtubeId": "usu0XY4QNB0"
+  },
+  {
+    "id": "s296",
+    "title": "Christopher Walking",
+    "film": "Meet the Woo",
+    "year": 2019,
+    "singer": "Pop Smoke",
+    "youtubeId": "oib2gIA0W4k"
+  },
+  {
+    "id": "s297",
+    "title": "What You Know Bout Love",
+    "film": "Faith",
+    "year": 2021,
+    "singer": "Pop Smoke",
+    "youtubeId": "uuodbSVO3z0"
+  },
+  {
+    "id": "s298",
+    "title": "For the Night",
+    "film": "Shoot for the Stars, Aim for the Moon",
+    "year": 2020,
+    "singer": "Pop Smoke, Lil Baby, DaBaby",
+    "youtubeId": "Q9pjm4cNsfc"
+  },
+  {
+    "id": "s299",
+    "title": "Mood Swings",
+    "film": "Shoot for the Stars, Aim for the Moon",
+    "year": 2020,
+    "singer": "Pop Smoke, Lil Tjay",
+    "youtubeId": "mM8ostx0Ub8"
+  },
+  {
+    "id": "s300",
+    "title": "Aim for the Moon",
+    "film": "Shoot for the Stars, Aim for the Moon",
+    "year": 2020,
+    "singer": "Pop Smoke, Quavo",
+    "youtubeId": "Qh2UmXaa-4E"
+  },
+  {
+    "id": "s301",
+    "title": "Hello",
+    "film": "Shoot for the Stars, Aim for the Moon",
+    "year": 2020,
+    "singer": "Pop Smoke",
+    "youtubeId": "fazMSCZg-mw"
+  },
+  {
+    "id": "s302",
+    "title": "Diana",
+    "film": "Meet the Woo 2",
+    "year": 2020,
+    "singer": "Pop Smoke, Belly",
+    "youtubeId": "55LDvtaH7SY"
+  },
+  {
+    "id": "s303",
+    "title": "Gatti",
+    "film": "Meet the Woo 2",
+    "year": 2020,
+    "singer": "Pop Smoke",
+    "youtubeId": "kx7P_ENnDPE"
+  },
+  {
+    "id": "s304",
+    "title": "Boom Shaka",
+    "film": "Single",
+    "year": 2021,
+    "singer": "KR$NA",
+    "youtubeId": "cL0KKSPjZf8"
+  },
+  {
+    "id": "s305",
+    "title": "I Guess",
+    "film": "Single",
+    "year": 2020,
+    "singer": "KR$NA",
+    "youtubeId": "Qg9LxRHLbAk"
+  },
+  {
+    "id": "s306",
+    "title": "Hola Amigo",
+    "film": "Single",
+    "year": 2020,
+    "singer": "KR$NA",
+    "youtubeId": "De9VIp37CjY"
+  },
+  {
+    "id": "s307",
+    "title": "Joota Japani",
+    "film": "Single",
+    "year": 2021,
+    "singer": "KR$NA",
+    "youtubeId": "vR16Gu-Uq00"
+  },
+  {
+    "id": "s308",
+    "title": "No Cap",
+    "film": "Single",
+    "year": 2021,
+    "singer": "KR$NA",
+    "youtubeId": "PejQbGZraqg"
+  },
+  {
+    "id": "s309",
+    "title": "Baap Se",
+    "film": "Single",
+    "year": 2020,
+    "singer": "KR$NA, Fotty Seven",
+    "youtubeId": "J2wBCqq8QVg"
+  },
+  {
+    "id": "s310",
+    "title": "Maharani",
+    "film": "Single",
+    "year": 2021,
+    "singer": "KR$NA",
+    "youtubeId": "KPEJDCFe3-A"
+  },
+  {
+    "id": "s311",
+    "title": "No Losses",
+    "film": "Single",
+    "year": 2020,
+    "singer": "KR$NA",
+    "youtubeId": "ed9Ustk2g6w"
+  },
+  {
+    "id": "s312",
+    "title": "Kaisa Mera Desh",
+    "film": "Single",
+    "year": 2010,
+    "singer": "KR$NA",
+    "youtubeId": "XMd4U6bb130"
+  },
+  {
+    "id": "s313",
+    "title": "Mere Gully Mein",
+    "film": "Single",
+    "year": 2015,
+    "singer": "DIVINE, Naezy",
+    "youtubeId": "860qOhUsj48"
+  },
+  {
+    "id": "s314",
+    "title": "Farak",
+    "film": "Kohinoor",
+    "year": 2020,
+    "singer": "DIVINE",
+    "youtubeId": "hqn0cxi2d0A"
+  },
+  {
+    "id": "s315",
+    "title": "One Side",
+    "film": "Single",
+    "year": 2018,
+    "singer": "DIVINE",
+    "youtubeId": "B2KWicLxNvg"
+  },
+  {
+    "id": "s316",
+    "title": "Junoon",
+    "film": "Single",
+    "year": 2020,
+    "singer": "DIVINE",
+    "youtubeId": "UK9zjJ-KiPQ"
+  },
+  {
+    "id": "s317",
+    "title": "Punya Paap",
+    "film": "Kohinoor",
+    "year": 2020,
+    "singer": "DIVINE",
+    "youtubeId": "4wTTAWjNlDM"
+  },
+  {
+    "id": "s318",
+    "title": "Kohinoor",
+    "film": "Kohinoor",
+    "year": 2020,
+    "singer": "DIVINE",
+    "youtubeId": "7dt9LvdSdIA"
+  },
+  {
+    "id": "s319",
+    "title": "Jungli Sher",
+    "film": "Single",
+    "year": 2016,
+    "singer": "DIVINE",
+    "youtubeId": "9Wsi7YTI2nY"
+  },
+  {
+    "id": "s320",
+    "title": "Chal Bombay",
+    "film": "Single",
+    "year": 2017,
+    "singer": "DIVINE",
+    "youtubeId": "FS9dkwhPypY"
+  },
+  {
+    "id": "s321",
+    "title": "Satya",
+    "film": "Single",
+    "year": 2017,
+    "singer": "DIVINE",
+    "youtubeId": "rO4DbBjaWJY"
+  },
+  {
+    "id": "s322",
+    "title": "Mirchi",
+    "film": "Single",
+    "year": 2019,
+    "singer": "DIVINE, MC Altaf, Stylo G, Phenom",
+    "youtubeId": "w5Aioq5VYF0"
+  },
+  {
+    "id": "s323",
+    "title": "Baazigar",
+    "film": "Single",
+    "year": 2022,
+    "singer": "DIVINE",
+    "youtubeId": "6Z7tW64jpTM"
+  },
+  {
+    "id": "s324",
+    "title": "3:59 AM",
+    "film": "Single",
+    "year": 2020,
+    "singer": "DIVINE, Naezy",
+    "youtubeId": "eHyl9KG9RWA"
+  },
+  {
+    "id": "s325",
+    "title": "Saltanat",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Rocksun",
+    "youtubeId": "r_A8oVoJXVM"
+  },
+  {
+    "id": "s326",
+    "title": "Gulabachya Phula",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Rocksun",
+    "youtubeId": "YhCNeMzr64M"
+  },
+  {
+    "id": "s327",
+    "title": "Ghaat Zala",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "b5ebD8ECubQ"
+  },
+  {
+    "id": "s328",
+    "title": "Mahaan",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "m2pAAs_lpWg"
+  },
+  {
+    "id": "s329",
+    "title": "Saheb",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "iVeSLseFZqM"
+  },
+  {
+    "id": "s330",
+    "title": "Dominance",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "MZZqkPBL1Zk"
+  },
+  {
+    "id": "s331",
+    "title": "Khitaab",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "uKozRb2aYwM"
+  },
+  {
+    "id": "s332",
+    "title": "Shasan",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "eo809Pth-8Y"
+  },
+  {
+    "id": "s333",
+    "title": "Nalayak",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "Zf5Y0-2MZCI"
+  },
+  {
+    "id": "s334",
+    "title": "Kalakar",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "BPUCRAoaNWA"
+  },
+  {
+    "id": "s335",
+    "title": "Bai Cha Naad",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "edIUMkh7dqI"
+  },
+  {
+    "id": "s336",
+    "title": "Rx100",
+    "film": "Single",
+    "year": 2022,
+    "singer": "MC Gawthi",
+    "youtubeId": "cfYCUKQtmp0"
+  },
+  {
+    "id": "s337",
+    "title": "Tap Kar",
+    "film": "Single",
+    "year": 2022,
+    "singer": "MC Gawthi",
+    "youtubeId": "TcqQTIAWrCo"
+  },
+  {
+    "id": "s338",
+    "title": "Company",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "5vYQZYaO_5o"
+  },
+  {
+    "id": "s339",
+    "title": "Khunnas",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "uU_KA8Ij98A"
+  },
+  {
+    "id": "s340",
+    "title": "Numberkari",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "R6JWN9M6w0M"
+  },
+  {
+    "id": "s341",
+    "title": "Most Wanted",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "SO_BZTA62j8"
+  },
+  {
+    "id": "s342",
+    "title": "Sagle Tangto",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "rW9648I28MI"
+  },
+  {
+    "id": "s343",
+    "title": "Matter",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "dtvpeR3-NyE"
+  },
+  {
+    "id": "s344",
+    "title": "302",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gawthi",
+    "youtubeId": "RzPmSmvybz0"
   }
 ]
