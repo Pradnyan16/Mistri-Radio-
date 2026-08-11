@@ -1,0 +1,42 @@
+[
+  {
+    "id": "s1",
+    "title": "Ek Pyar Ka Nagma Hai",
+    "film": "Shor",
+    "year": 1972,
+    "singer": "Lata Mangeshkar, Mukesh",
+    "youtubeId": "HD6JPjWF9z4"
+  },
+  {
+    "id": "s2",
+    "title": "Chalte Chalte Mere Yeh Geet",
+    "film": "Chalte Chalte",
+    "year": 1976,
+    "singer": "Kishore Kumar",
+    "youtubeId": "I9_IkQIFEl0"
+  },
+  {
+    "id": "s3",
+    "title": "Kasme Waade Pyar Wafa",
+    "film": "Upkar",
+    "year": 1967,
+    "singer": "Manna Dey",
+    "youtubeId": "uKR-BubJWNk"
+  },
+  {
+    "id": "s4",
+    "title": "Mere Desh Ki Dharti",
+    "film": "Upkar",
+    "year": 1967,
+    "singer": "Mahendra Kapoor",
+    "youtubeId": "-5ef7epnR60"
+  },
+  {
+    "id": "s5",
+    "title": "Zindagi Ek Safar Hai Suhana",
+    "film": "Andaz",
+    "year": 1971,
+    "singer": "Kishore Kumar",
+    "youtubeId": "OSpbQc4DZCA"
+  }
+]

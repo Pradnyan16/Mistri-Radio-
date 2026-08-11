@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Warm site palette: brick, rust, cream, faded gold. */
+  --color-brick: #8c3a2b;
+  --color-brick-deep: #6b2a1f;
+  --color-rust: #b4532a;
+  --color-rust-light: #d0743f;
+  --color-cream: #f4e6c8;
+  --color-cream-dim: #d9c5a0;
+  --color-gold: #c9a227;
+  --color-gold-faded: #a98b3c;
+  --color-soot: #23150f;
+  --color-soot-light: #34211a;
+
+  /* Self-hosted from /public/fonts, latin + devanagari subsets only. Every
+     face is font-display: swap, so text paints in the system fallback first
+     and upgrades when the file lands. */
+  --font-sans: 'Familjen Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-deva:
+    'Anek Devanagari', 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-soot);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    /* The player bar is fixed; keep content clear of it and of the home bar. */
+    overscroll-behavior-y: none;
+  }
+
+  /* Big touch targets, no iOS tap flash. */
+  button {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+@utility deva {
+  font-family: var(--font-deva);
+}
+
+/* Slow drifting glow behind the scrim — cheap, GPU-only, respects reduced motion. */
+@keyframes emberDrift {
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: translate3d(0, -2%, 0) scale(1.06);
+  }
+}
+
+.ember {
+  animation: emberDrift 14s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ember {
+    animation: none;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

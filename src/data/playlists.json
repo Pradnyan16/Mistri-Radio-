@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "subah-ki-shift",
+    "name": "Morning Shift",
+    "hindiName": "सुबह की शिफ्ट",
+    "blurb": "Light and easy. For the first hours, before the sun gets heavy.",
+    "songIds": ["s1", "s3", "s5"]
+  },
+  {
+    "slug": "dopahar-ki-chhaon",
+    "name": "Afternoon Shade",
+    "hindiName": "दोपहर की छाँव",
+    "blurb": "Slow ones for the lunch break, sitting under the scaffolding.",
+    "songIds": ["s2", "s4"]
+  },
+  {
+    "slug": "ghar-ki-yaad",
+    "name": "Home on the Mind",
+    "hindiName": "घर की याद",
+    "blurb": "For everyone working far from their village.",
+    "songIds": ["s1", "s2", "s3", "s4", "s5"]
+  }
+]
