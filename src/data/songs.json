@@ -1910,5 +1910,125 @@
     "year": 1994,
     "singer": "Kumar Sanu",
     "youtubeId": "qd36bbnZYpE"
+  },
+  {
+    "id": "s240",
+    "title": "Pinnak",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Sambata",
+    "youtubeId": "l7lk6IcskD8"
+  },
+  {
+    "id": "s241",
+    "title": "Karar",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Sambata",
+    "youtubeId": "wIL7KzTLxXU"
+  },
+  {
+    "id": "s242",
+    "title": "Nusti Charcha",
+    "film": "Single",
+    "year": 2024,
+    "singer": "MC Gavthi",
+    "youtubeId": "5vYQZYaO_5o"
+  },
+  {
+    "id": "s243",
+    "title": "Gavguthi",
+    "film": "Single",
+    "year": 2023,
+    "singer": "MC Gavthi",
+    "youtubeId": "cfYCUKQtmp0"
+  },
+  {
+    "id": "s244",
+    "title": "Jwala",
+    "film": "Single",
+    "year": 2022,
+    "singer": "Rocksun",
+    "youtubeId": "Umy2Mt-6qaM"
+  },
+  {
+    "id": "s245",
+    "title": "Bhid",
+    "film": "Single",
+    "year": 2023,
+    "singer": "Rocksun",
+    "youtubeId": "YhCNeMzr64M"
+  },
+  {
+    "id": "s246",
+    "title": "Tauba Tauba",
+    "film": "Bad Newz",
+    "year": 2024,
+    "singer": "Karan Aujla",
+    "youtubeId": "LK7-_dgAVQE"
+  },
+  {
+    "id": "s247",
+    "title": "Softly",
+    "film": "Making Memories",
+    "year": 2023,
+    "singer": "Karan Aujla",
+    "youtubeId": "cWMxCE2HTag"
+  },
+  {
+    "id": "s248",
+    "title": "Winning Speech",
+    "film": "Single",
+    "year": 2024,
+    "singer": "Karan Aujla",
+    "youtubeId": "vsWxs1tuwDk"
+  },
+  {
+    "id": "s249",
+    "title": "Blue Eyes",
+    "film": "Single",
+    "year": 2013,
+    "singer": "Yo Yo Honey Singh",
+    "youtubeId": "NbyHNASFi6U"
+  },
+  {
+    "id": "s250",
+    "title": "Desi Kalakaar",
+    "film": "Desi Kalakaar",
+    "year": 2014,
+    "singer": "Yo Yo Honey Singh",
+    "youtubeId": "jTg15DrXhB0"
+  },
+  {
+    "id": "s251",
+    "title": "Brown Rang",
+    "film": "International Villager",
+    "year": 2011,
+    "singer": "Yo Yo Honey Singh",
+    "youtubeId": "MfY9YO3u7GM"
+  },
+  {
+    "id": "s252",
+    "title": "High Rated Gabru",
+    "film": "Nawabzaade",
+    "year": 2017,
+    "singer": "Guru Randhawa",
+    "youtubeId": "hjWf8A0YNSE"
+  },
+  {
+    "id": "s253",
+    "title": "Suit Suit",
+    "film": "Hindi Medium",
+    "year": 2017,
+    "singer": "Guru Randhawa",
+    "youtubeId": "L3ZVd-xJfKc"
+  },
+  {
+    "id": "s254",
+    "title": "Lahore",
+    "film": "Single",
+    "year": 2017,
+    "singer": "Guru Randhawa",
+    "youtubeId": "dZ0fwJojhrs"
   }
 ]
