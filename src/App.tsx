@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Route, Routes } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import { Backdrop } from './components/Backdrop'
 import { PlayerBar } from './components/PlayerBar'
 import { Home } from './routes/Home'
@@ -42,6 +43,7 @@ export function App() {
         </Routes>
       </main>
       <PlayerBar />
+      <Analytics />
     </>
   )
 }
