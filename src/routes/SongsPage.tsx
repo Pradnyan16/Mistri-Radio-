@@ -39,6 +39,16 @@ export function SongsPage() {
 
   const isLive = station.slug === dynamicStation.slug
 
+  const groupedByArtist = useMemo(() => {
+    const groups = new Map<string, Song[]>()
+    for (const s of songs) {
+      const primary = s.singer.split(',')[0].trim()
+      if (!groups.has(primary)) groups.set(primary, [])
+      groups.get(primary)!.push(s)
+    }
+    return Array.from(groups.entries()).sort((a, b) => a[0].localeCompare(b[0]))
+  }, [])
+
   return (
     <>
       <div className="bg-soot/40 backdrop-blur-md border-t border-cream/10 shadow-[0_-10px_40px_rgba(0,0,0,0.3)] mt-[15vh]">
@@ -95,17 +105,48 @@ export function SongsPage() {
             </div>
           </div>
 
-          <SongList
-            songs={filteredSongs}
-            className="mt-10"
-            onPlay={(song) =>
-              playSong(
-                song,
-                dynamicStation,
-                selectedSinger ? filteredSongs.map((s) => s.id) : undefined
-              )
-            }
-          />
+          {selectedSinger ? (
+            <SongList
+              songs={filteredSongs}
+              className="mt-10"
+              onPlay={(song) => playSong(song, dynamicStation, filteredSongs.map((s) => s.id))}
+            />
+          ) : (
+            <div className="mt-10 space-y-8">
+              {groupedByArtist.map(([artist, artistSongs]) => {
+                const artistStation: Station = {
+                  slug: `singer-${artist}`,
+                  name: artist,
+                  hindiName: artist,
+                }
+                const isArtistLive = station.slug === artistStation.slug
+                return (
+                  <div key={artist}>
+                    <div className="flex items-baseline justify-between gap-3">
+                      <h2 className="text-base font-semibold text-cream/90">{artist}</h2>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          playStation(artistStation, artistSongs.map((s) => s.id))
+                        }
+                        disabled={isArtistLive}
+                        className="shrink-0 rounded-full border border-cream/20 px-3 py-1 text-[11px] font-mono uppercase tracking-wide text-cream/70 transition-colors hover:border-gold hover:text-gold disabled:border-cream/10 disabled:text-cream/40"
+                      >
+                        {isArtistLive ? 'Playing' : `Shuffle · ${artistSongs.length}`}
+                      </button>
+                    </div>
+                    <SongList
+                      songs={artistSongs}
+                      className="mt-3"
+                      onPlay={(song) =>
+                        playSong(song, artistStation, artistSongs.map((s) => s.id))
+                      }
+                    />
+                  </div>
+                )
+              })}
+            </div>
+          )}
 
           <Footer />
         </div>
