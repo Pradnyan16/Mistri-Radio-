@@ -12,10 +12,9 @@ export function Backdrop() {
           sizes="100vw"
         />
         <img
-          src="/backdrop-mobile.webp"
-          srcSet="/backdrop-mobile-640.webp 640w, /backdrop-mobile.webp 900w"
+          src="/mobile-bg.jpg"
           sizes="100vw"
-          alt="Masons at work on a brick wall — one levelling a course, a boy passing bricks, a plasterer finishing the render."
+          alt="Mistri Radio custom background"
           fetchPriority="high"
           decoding="async"
           className="h-full w-full object-cover"

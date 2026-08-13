@@ -26,8 +26,16 @@ function NextIcon() {
   )
 }
 
+function PrevIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className="h-5 w-5 fill-current">
+      <path d="M18 5.5v13L9 12zM7.5 5H5v14h2.5z" />
+    </svg>
+  )
+}
+
 export function PlayerBar() {
-  const { song, station, needsTap, isPlaying, isBuffering, position, duration, stalled, toggle, next } =
+  const { song, station, needsTap, isPlaying, isBuffering, position, duration, stalled, toggle, next, prev, seekTo } =
     usePlayer()
 
   const pct = duration > 0 ? Math.min(100, (position / duration) * 100) : 0
@@ -44,8 +52,8 @@ export function PlayerBar() {
 
   return (
     <div className="fixed bottom-4 left-4 right-4 sm:bottom-8 sm:left-1/2 sm:right-auto sm:w-[32rem] sm:-translate-x-1/2 z-50">
-      <div className="flex items-center gap-3 rounded-full border border-cream/15 bg-soot/65 backdrop-blur-2xl shadow-[0_8px_32px_rgba(0,0,0,0.5)] px-2 py-2 sm:px-3 sm:py-2">
-        <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full bg-brick-deep sm:h-14 sm:w-14 shadow-inner">
+      <div className="flex items-center gap-3 rounded-full border border-white/15 bg-gradient-to-br from-white/5 to-soot/30 backdrop-blur-[40px] shadow-[0_16px_40px_rgba(0,0,0,0.6),inset_0_1px_1px_rgba(255,255,255,0.25)] px-2 py-2 sm:px-3 sm:py-2">
+        <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full bg-brick-deep sm:h-14 sm:w-14 shadow-[0_4px_12px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.3)]">
           {song && (
             <img
               src={thumbnailFor(song.youtubeId)}
@@ -65,10 +73,20 @@ export function PlayerBar() {
           </p>
           <p className="mt-0.5 truncate text-[11px] leading-tight text-cream/70">{statusLine}</p>
           
-          <div className="mt-2 h-1 w-full overflow-hidden rounded-full bg-cream/10">
+          <div className="mt-2 relative h-3 w-full group flex items-center">
+            <div className="absolute w-full h-1 rounded-full bg-cream/10 pointer-events-none" />
             <div
-              className="h-full rounded-full bg-gold transition-[width] duration-500 ease-linear"
+              className="absolute h-1 rounded-full bg-gold transition-[width] duration-200 ease-linear pointer-events-none"
               style={{ width: `${pct}%` }}
+            />
+            <input
+              type="range"
+              min="0"
+              max={duration || 100}
+              value={position || 0}
+              onChange={(e) => seekTo(Number(e.target.value))}
+              className="absolute w-full h-full opacity-0 cursor-pointer m-0 z-10"
+              aria-label="Seek time"
             />
           </div>
         </div>
@@ -77,6 +95,15 @@ export function PlayerBar() {
           <div>{formatTime(position)}</div>
           <div className="uppercase mt-1">{station.name || 'ALL SONGS'}</div>
         </div>
+
+        <button
+          type="button"
+          onClick={prev}
+          aria-label="Previous song"
+          className="grid h-12 w-12 shrink-0 place-items-center rounded-full text-cream/80 transition-all hover:bg-cream/10 hover:text-cream active:scale-95 ml-1 sm:ml-0"
+        >
+          <PrevIcon />
+        </button>
 
         <button
           type="button"

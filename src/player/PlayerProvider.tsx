@@ -42,6 +42,8 @@ type PlayerApi = PlayerState & {
   tuneIn: () => void
   toggle: () => void
   next: () => void
+  prev: () => void
+  seekTo: (seconds: number) => void
   playStation: (station: Station, songIds?: string[]) => void
   playSong: (targetSong: Song, station: Station, songIds?: string[]) => void
 }
@@ -57,6 +59,7 @@ export function usePlayer(): PlayerApi {
 export function PlayerProvider({ children }: { children: ReactNode }) {
   const hostRef = useRef<HTMLDivElement | null>(null)
   const playerRef = useRef<YTPlayer | null>(null)
+  const audioRef = useRef<HTMLAudioElement | null>(null)
 
   const [station, setStation] = useState<Station>(ALL_STATION)
   const [queue, setQueue] = useState<Song[]>(() => shuffle(ALL_SONGS))
@@ -93,6 +96,18 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
     failures.current = 0
     advance(1)
   }, [advance])
+
+  const prev = useCallback(() => {
+    failures.current = 0
+    advance(-1)
+  }, [advance])
+
+  const seekTo = useCallback((seconds: number) => {
+    const player = playerRef.current
+    if (!player) return
+    player.seekTo(seconds, true)
+    setPosition(seconds)
+  }, [])
 
   // --- Create the player once. ------------------------------------------
   useEffect(() => {
@@ -208,6 +223,17 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
     else player.playVideo()
   }, [isPlaying, needsTap, tuneIn])
 
+  // Keep an active audio context for background playback on mobile
+  useEffect(() => {
+    const audio = audioRef.current
+    if (!audio) return
+    if (isPlaying) {
+      audio.play().catch(() => {})
+    } else {
+      audio.pause()
+    }
+  }, [isPlaying])
+
   const playStation = useCallback((nextStation: Station, songIds?: string[]) => {
     const pool = songIds?.length
       ? songIds.map((id) => byId.get(id)).filter((s): s is Song => Boolean(s))
@@ -253,7 +279,8 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
     navigator.mediaSession.setActionHandler('play', () => playerRef.current?.playVideo())
     navigator.mediaSession.setActionHandler('pause', () => playerRef.current?.pauseVideo())
     navigator.mediaSession.setActionHandler('nexttrack', next)
-  }, [song, next])
+    navigator.mediaSession.setActionHandler('previoustrack', prev)
+  }, [song, next, prev])
 
   const value = useMemo<PlayerApi>(
     () => ({
@@ -268,6 +295,8 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       tuneIn,
       toggle,
       next,
+      prev,
+      seekTo,
       playStation,
       playSong,
     }),
@@ -283,6 +312,8 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       tuneIn,
       toggle,
       next,
+      prev,
+      seekTo,
       playStation,
       playSong,
     ],
@@ -298,6 +329,12 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
         aria-hidden="true"
         className="pointer-events-none fixed opacity-0"
         style={{ left: -9999, top: 0, width: 320, height: 180 }}
+      />
+      <audio 
+        ref={audioRef} 
+        src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=" 
+        loop 
+        playsInline 
       />
     </PlayerContext.Provider>
   )
