@@ -6,6 +6,7 @@ export type YTPlayer = {
   mute(): void
   unMute(): void
   setVolume(v: number): void
+  seekTo(seconds: number, allowSeekAhead: boolean): void
   getCurrentTime(): number
   getDuration(): number
   destroy(): void
